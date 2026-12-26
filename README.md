@@ -6,15 +6,15 @@ A Neovim colorscheme blending [Kanagawa](https://github.com/rebelot/kanagawa.nvi
 
 | | wave | dragon |
 |---|---|---|
-| Background | `#221f22` | `#181616` |
+| Background | `#1f1d23` | `#181616` |
 | Foreground | `#dcd7ba` | `#cac8c0` |
 | Functions | `#7daaff` | `#83a5c4` |
 | Keywords | `#b58ff6` | `#a18fcd` |
 | Strings | `#d9a656` | `#c4a882` |
 | Types | `#3ed4cf` | `#6ea396` |
 | Constants / builtins | `#e84c7b` | `#c07070` |
-| Operators / punctuation | `#ab9bad` | `#948888` |
-| Comments | `#9a869d` | `#8c7d7d` |
+| Operators / punctuation | `#a59bb1` | `#948888` |
+| Comments | `#9487a2` | `#8c7d7d` |
 
 ## Requirements
 
@@ -110,7 +110,10 @@ require("kanoxo").setup({
   -- dim inactive windows (NormalNC uses bg_dim when true, links Normal when false)
   dimInactive = false,
 
-  -- populate vim.g.terminal_color_0 … terminal_color_15
+  -- populate vim.g.terminal_color_0 … terminal_color_15 and answer
+  -- OSC 11 background queries from :terminal children with the palette bg
+  -- (even when transparent, so palette-reading programs like opencode's
+  -- "system" theme derive correct colors inside Neovim terminals)
   terminal_colors = true,
 
   -- italic styles (set italic = false to disable)
@@ -179,11 +182,11 @@ Both options require the overlay to be applied so `pkgs.vimPlugins.kanoxo` resol
 
 | Role | Color | Preview |
 |------|-------|---------|
-| Background | `#221f22` | ![](https://placehold.co/16x16/221f22/221f22.png) |
-| Background dim | `#181618` | ![](https://placehold.co/16x16/181618/181618.png) |
-| Selection | `#362c38` | ![](https://placehold.co/16x16/362c38/362c38.png) |
-| Comments | `#9a869d` | ![](https://placehold.co/16x16/9a869d/9a869d.png) |
-| Operators | `#ab9bad` | ![](https://placehold.co/16x16/ab9bad/ab9bad.png) |
+| Background | `#1f1d23` | ![](https://placehold.co/16x16/1f1d23/1f1d23.png) |
+| Background dim | `#17161a` | ![](https://placehold.co/16x16/17161a/17161a.png) |
+| Selection | `#31293b` | ![](https://placehold.co/16x16/31293b/31293b.png) |
+| Comments | `#9487a2` | ![](https://placehold.co/16x16/9487a2/9487a2.png) |
+| Operators | `#a59bb1` | ![](https://placehold.co/16x16/a59bb1/a59bb1.png) |
 | Foreground | `#dcd7ba` | ![](https://placehold.co/16x16/dcd7ba/dcd7ba.png) |
 | Red | `#e84c7b` | ![](https://placehold.co/16x16/e84c7b/e84c7b.png) |
 | Orange | `#e89060` | ![](https://placehold.co/16x16/e89060/e89060.png) |

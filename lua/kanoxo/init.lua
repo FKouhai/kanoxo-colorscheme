@@ -31,6 +31,13 @@ local function apply_transparent(p)
   })
 end
 
+local function osc11_reply(hex)
+  local r = tonumber(hex:sub(2, 3), 16)
+  local g = tonumber(hex:sub(4, 5), 16)
+  local b = tonumber(hex:sub(6, 7), 16)
+  return string.format("\27]11;rgb:%02x%02x/%02x%02x/%02x%02x\007", r, r, g, g, b, b)
+end
+
 function M.load(variant)
   variant = variant or M.config.variant
   M.config.variant = variant
@@ -39,6 +46,7 @@ function M.load(variant)
     vim.notify("kanoxo: unknown variant '" .. variant .. "'. Use 'wave' or 'dragon'.", vim.log.levels.ERROR)
     return
   end
+  local bg_hex = p.bg
 
   vim.cmd("highlight clear")
   if vim.fn.exists("syntax_on") == 1 then
@@ -59,6 +67,24 @@ function M.load(variant)
     for i = 0, 15 do
       vim.g["terminal_color_" .. i] = s.terminal[i]
     end
+    -- With transparent=true, Normal has no bg, so Neovim answers OSC 11
+    -- background queries from :terminal children with black. Palette-reading
+    -- programs (e.g. opencode's "system" theme) then derive wrong colors
+    -- inside Neovim terminals. Answer with the real palette bg ourselves.
+    local group = vim.api.nvim_create_augroup("kanoxo_terminal_queries", { clear = true })
+    vim.api.nvim_create_autocmd("TermRequest", {
+      group = group,
+      desc = "kanoxo: answer OSC 11 background queries with palette bg",
+      callback = function(ev)
+        local seq = ev.data.sequence
+        if seq:match("^\27%]11;") and seq:find("?", 1, true) then
+          local ok, job = pcall(vim.api.nvim_buf_get_var, ev.buf, "terminal_job_id")
+          if ok then
+            vim.fn.chansend(job, osc11_reply(bg_hex))
+          end
+        end
+      end,
+    })
   end
 end
 

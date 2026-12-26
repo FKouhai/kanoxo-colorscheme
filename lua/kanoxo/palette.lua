@@ -1,22 +1,23 @@
 local M = {}
 
--- wave: palette blend — Kanagawa slate/vivid values moved 35% toward Oxocarbon
--- counterparts (HSLuv blend-hex); warm fg and orange/yellow held.
+-- wave: palette blend — accents moved 35% toward Oxocarbon counterparts
+-- (HSLuv blend-hex), backgrounds/grays only 15% (35% warmed slate to mauve);
+-- warm fg and orange/yellow held.
 M.wave = {
-  -- backgrounds (dark < dim < bg < float; slate desaturated toward neutral)
-  bg       = "#221f22",
-  bg_dim   = "#181618",
-  bg_dark  = "#121113",
-  bg_sel   = "#362c38",
-  bg_float = "#2e2632",
-  bg_menu  = "#1c1a1d",
-  border   = "#4e4151",
+  -- backgrounds (dark < dim < bg < float; slate lightly desaturated)
+  bg       = "#1f1d23",
+  bg_dim   = "#17161a",
+  bg_dark  = "#111013",
+  bg_sel   = "#31293b",
+  bg_float = "#2a2538",
+  bg_menu  = "#1b191f",
+  border   = "#483d55",
   -- foregrounds (warm Kanagawa fuji held, comment grays blended toward neutral)
   fg       = "#dcd7ba",
   fg_dim   = "#c8c4a0",
-  fg_dark  = "#837485",
-  comment  = "#9a869d",
-  operator = "#ab9bad",
+  fg_dark  = "#7e718b",
+  comment  = "#9487a2",
+  operator = "#a59bb1",
   none     = "NONE",
   -- accents (blended toward verbatim Oxocarbon dark; orange/yellow held)
   red      = "#e84c7b",
@@ -35,7 +36,7 @@ M.wave = {
   purple_br= "#c29afa",
   teal_br  = "#55ded8",
   white    = "#dcd7ba",
-  black    = "#121113",
+  black    = "#111013",
   -- tinted diff backgrounds (blended toward Oxocarbon)
   diff_add_bg    = "#192f29",
   diff_change_bg = "#441f24",
