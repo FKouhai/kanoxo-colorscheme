@@ -23,10 +23,11 @@ end
 local failures = 0
 for _, variant in ipairs({ "wave", "dragon" }) do
   local p = require("kanoxo.palette")[variant]
+  local comment = p.comment or p.fg_dark
   local n = ratio(p.fg, p.bg)
-  local c = ratio(p.fg_dark, p.bg)
+  local c = ratio(comment, p.bg)
   print(string.format("%s Normal %s/%s = %.2f (want >= 7)", variant, p.fg, p.bg, n))
-  print(string.format("%s Comment %s/%s = %.2f (want >= 3)", variant, p.fg_dark, p.bg, c))
+  print(string.format("%s Comment %s/%s = %.2f (want >= 3)", variant, comment, p.bg, c))
   if n < 7 then
     failures = failures + 1
   end

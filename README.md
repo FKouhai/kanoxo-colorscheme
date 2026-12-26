@@ -6,12 +6,15 @@ A Neovim colorscheme blending [Kanagawa](https://github.com/rebelot/kanagawa.nvi
 
 | | wave | dragon |
 |---|---|---|
-| Background | `#1c1c24` | `#181616` |
+| Background | `#221f22` | `#181616` |
 | Foreground | `#dcd7ba` | `#cac8c0` |
-| Functions | `#80aaff` | `#8aa3b8` |
-| Keywords | `#b08cf0` | `#9c8ec2` |
-| Strings | `#5cc070` | `#8aaa8a` |
-| Types | `#3fd0c9` | `#6f9a8d` |
+| Functions | `#7daaff` | `#83a5c4` |
+| Keywords | `#b58ff6` | `#a18fcd` |
+| Strings | `#d9a656` | `#c4a882` |
+| Types | `#3ed4cf` | `#6ea396` |
+| Constants / builtins | `#e84c7b` | `#c07070` |
+| Operators / punctuation | `#ab9bad` | `#948888` |
+| Comments | `#9a869d` | `#8c7d7d` |
 
 ## Requirements
 
@@ -176,19 +179,20 @@ Both options require the overlay to be applied so `pkgs.vimPlugins.kanoxo` resol
 
 | Role | Color | Preview |
 |------|-------|---------|
-| Background | `#1c1c24` | ![](https://placehold.co/16x16/1c1c24/1c1c24.png) |
-| Background dim | `#16161d` | ![](https://placehold.co/16x16/16161d/16161d.png) |
-| Selection | `#2a2740` | ![](https://placehold.co/16x16/2a2740/2a2740.png) |
-| Comments | `#76718d` | ![](https://placehold.co/16x16/76718d/76718d.png) |
+| Background | `#221f22` | ![](https://placehold.co/16x16/221f22/221f22.png) |
+| Background dim | `#181618` | ![](https://placehold.co/16x16/181618/181618.png) |
+| Selection | `#362c38` | ![](https://placehold.co/16x16/362c38/362c38.png) |
+| Comments | `#9a869d` | ![](https://placehold.co/16x16/9a869d/9a869d.png) |
+| Operators | `#ab9bad` | ![](https://placehold.co/16x16/ab9bad/ab9bad.png) |
 | Foreground | `#dcd7ba` | ![](https://placehold.co/16x16/dcd7ba/dcd7ba.png) |
-| Red | `#e5486a` | ![](https://placehold.co/16x16/e5486a/e5486a.png) |
+| Red | `#e84c7b` | ![](https://placehold.co/16x16/e84c7b/e84c7b.png) |
 | Orange | `#e89060` | ![](https://placehold.co/16x16/e89060/e89060.png) |
 | Yellow | `#d9a656` | ![](https://placehold.co/16x16/d9a656/d9a656.png) |
-| Green | `#5cc070` | ![](https://placehold.co/16x16/5cc070/5cc070.png) |
-| Teal | `#3fd0c9` | ![](https://placehold.co/16x16/3fd0c9/3fd0c9.png) |
-| Blue | `#80aaff` | ![](https://placehold.co/16x16/80aaff/80aaff.png) |
-| Purple | `#b08cf0` | ![](https://placehold.co/16x16/b08cf0/b08cf0.png) |
-| Pink | `#e09ab5` | ![](https://placehold.co/16x16/e09ab5/e09ab5.png) |
+| Green | `#54bf6c` | ![](https://placehold.co/16x16/54bf6c/54bf6c.png) |
+| Teal | `#3ed4cf` | ![](https://placehold.co/16x16/3ed4cf/3ed4cf.png) |
+| Blue | `#7daaff` | ![](https://placehold.co/16x16/7daaff/7daaff.png) |
+| Purple | `#b58ff6` | ![](https://placehold.co/16x16/b58ff6/b58ff6.png) |
+| Pink | `#eb91b5` | ![](https://placehold.co/16x16/eb91b5/eb91b5.png) |
 
 ### Dragon
 
@@ -197,15 +201,16 @@ Both options require the overlay to be applied so `pkgs.vimPlugins.kanoxo` resol
 | Background | `#181616` | ![](https://placehold.co/16x16/181616/181616.png) |
 | Background dim | `#131111` | ![](https://placehold.co/16x16/131111/131111.png) |
 | Selection | `#2d2a2a` | ![](https://placehold.co/16x16/2d2a2a/2d2a2a.png) |
-| Comments | `#7c6c6c` | ![](https://placehold.co/16x16/7c6c6c/7c6c6c.png) |
+| Comments | `#8c7d7d` | ![](https://placehold.co/16x16/8c7d7d/8c7d7d.png) |
+| Operators | `#948888` | ![](https://placehold.co/16x16/948888/948888.png) |
 | Foreground | `#cac8c0` | ![](https://placehold.co/16x16/cac8c0/cac8c0.png) |
 | Red | `#c07070` | ![](https://placehold.co/16x16/c07070/c07070.png) |
 | Orange | `#c08a5e` | ![](https://placehold.co/16x16/c08a5e/c08a5e.png) |
 | Yellow | `#c4a882` | ![](https://placehold.co/16x16/c4a882/c4a882.png) |
 | Green | `#8aaa8a` | ![](https://placehold.co/16x16/8aaa8a/8aaa8a.png) |
-| Teal | `#6f9a8d` | ![](https://placehold.co/16x16/6f9a8d/6f9a8d.png) |
-| Blue | `#8aa3b8` | ![](https://placehold.co/16x16/8aa3b8/8aa3b8.png) |
-| Purple | `#9c8ec2` | ![](https://placehold.co/16x16/9c8ec2/9c8ec2.png) |
+| Teal | `#6ea396` | ![](https://placehold.co/16x16/6ea396/6ea396.png) |
+| Blue | `#83a5c4` | ![](https://placehold.co/16x16/83a5c4/83a5c4.png) |
+| Purple | `#a18fcd` | ![](https://placehold.co/16x16/a18fcd/a18fcd.png) |
 | Pink | `#c1949c` | ![](https://placehold.co/16x16/c1949c/c1949c.png) |
 
 ## Plugin support
