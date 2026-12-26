@@ -6,15 +6,15 @@ A Neovim colorscheme blending [Kanagawa](https://github.com/rebelot/kanagawa.nvi
 
 | | wave | dragon |
 |---|---|---|
-| Background | `#1f1d23` | `#181616` |
+| Background | `#1c1c24` | `#181616` |
 | Foreground | `#dcd7ba` | `#cac8c0` |
-| Functions | `#7daaff` | `#83a5c4` |
-| Keywords | `#b58ff6` | `#a18fcd` |
+| Functions | `#80aaff` | `#8aa3b8` |
+| Keywords | `#b08cf0` | `#9c8ec2` |
 | Strings | `#d9a656` | `#c4a882` |
-| Types | `#3ed4cf` | `#6ea396` |
-| Constants / builtins | `#e84c7b` | `#c07070` |
-| Operators / punctuation | `#a59bb1` | `#948888` |
-| Comments | `#9487a2` | `#8c7d7d` |
+| Types | `#3fd0c9` | `#6f9a8d` |
+| Constants / builtins | `#e5486a` | `#c07070` |
+| Operators / punctuation | `#9f9bb3` | `#948888` |
+| Comments | `#8e89a6` | `#8c7d7d` |
 
 ## Requirements
 
@@ -182,20 +182,20 @@ Both options require the overlay to be applied so `pkgs.vimPlugins.kanoxo` resol
 
 | Role | Color | Preview |
 |------|-------|---------|
-| Background | `#1f1d23` | ![](https://placehold.co/16x16/1f1d23/1f1d23.png) |
-| Background dim | `#17161a` | ![](https://placehold.co/16x16/17161a/17161a.png) |
-| Selection | `#31293b` | ![](https://placehold.co/16x16/31293b/31293b.png) |
-| Comments | `#9487a2` | ![](https://placehold.co/16x16/9487a2/9487a2.png) |
-| Operators | `#a59bb1` | ![](https://placehold.co/16x16/a59bb1/a59bb1.png) |
+| Background | `#1c1c24` | ![](https://placehold.co/16x16/1c1c24/1c1c24.png) |
+| Background dim | `#16161d` | ![](https://placehold.co/16x16/16161d/16161d.png) |
+| Selection | `#2a2740` | ![](https://placehold.co/16x16/2a2740/2a2740.png) |
+| Comments | `#8e89a6` | ![](https://placehold.co/16x16/8e89a6/8e89a6.png) |
+| Operators | `#9f9bb3` | ![](https://placehold.co/16x16/9f9bb3/9f9bb3.png) |
 | Foreground | `#dcd7ba` | ![](https://placehold.co/16x16/dcd7ba/dcd7ba.png) |
-| Red | `#e84c7b` | ![](https://placehold.co/16x16/e84c7b/e84c7b.png) |
+| Red | `#e5486a` | ![](https://placehold.co/16x16/e5486a/e5486a.png) |
 | Orange | `#e89060` | ![](https://placehold.co/16x16/e89060/e89060.png) |
 | Yellow | `#d9a656` | ![](https://placehold.co/16x16/d9a656/d9a656.png) |
-| Green | `#54bf6c` | ![](https://placehold.co/16x16/54bf6c/54bf6c.png) |
-| Teal | `#3ed4cf` | ![](https://placehold.co/16x16/3ed4cf/3ed4cf.png) |
-| Blue | `#7daaff` | ![](https://placehold.co/16x16/7daaff/7daaff.png) |
-| Purple | `#b58ff6` | ![](https://placehold.co/16x16/b58ff6/b58ff6.png) |
-| Pink | `#eb91b5` | ![](https://placehold.co/16x16/eb91b5/eb91b5.png) |
+| Green | `#5cc070` | ![](https://placehold.co/16x16/5cc070/5cc070.png) |
+| Teal | `#3fd0c9` | ![](https://placehold.co/16x16/3fd0c9/3fd0c9.png) |
+| Blue | `#80aaff` | ![](https://placehold.co/16x16/80aaff/80aaff.png) |
+| Purple | `#b08cf0` | ![](https://placehold.co/16x16/b08cf0/b08cf0.png) |
+| Pink | `#e09ab5` | ![](https://placehold.co/16x16/e09ab5/e09ab5.png) |
 
 ### Dragon
 
@@ -211,9 +211,9 @@ Both options require the overlay to be applied so `pkgs.vimPlugins.kanoxo` resol
 | Orange | `#c08a5e` | ![](https://placehold.co/16x16/c08a5e/c08a5e.png) |
 | Yellow | `#c4a882` | ![](https://placehold.co/16x16/c4a882/c4a882.png) |
 | Green | `#8aaa8a` | ![](https://placehold.co/16x16/8aaa8a/8aaa8a.png) |
-| Teal | `#6ea396` | ![](https://placehold.co/16x16/6ea396/6ea396.png) |
-| Blue | `#83a5c4` | ![](https://placehold.co/16x16/83a5c4/83a5c4.png) |
-| Purple | `#a18fcd` | ![](https://placehold.co/16x16/a18fcd/a18fcd.png) |
+| Teal | `#6f9a8d` | ![](https://placehold.co/16x16/6f9a8d/6f9a8d.png) |
+| Blue | `#8aa3b8` | ![](https://placehold.co/16x16/8aa3b8/8aa3b8.png) |
+| Purple | `#9c8ec2` | ![](https://placehold.co/16x16/9c8ec2/9c8ec2.png) |
 | Pink | `#c1949c` | ![](https://placehold.co/16x16/c1949c/c1949c.png) |
 
 ## Plugin support
